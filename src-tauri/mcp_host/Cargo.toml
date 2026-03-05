@@ -1,0 +1,12 @@
+[package]
+name = "mcp_host"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+common = { path = "../common" }
+tokio = { version = "1.49.0", features = ["full"] }
+rmcp = { version = "0.14.0", features = ["server", "transport-io"] }
+anyhow = "1.0.100"
+notify = "9.0.0-rc.1"
+notify-debouncer-full = "0.7.0"

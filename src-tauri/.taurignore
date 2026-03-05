@@ -1,0 +1,5 @@
+binaries/
+*.d.ts
+dist
+node_modules/
+mcp_host/

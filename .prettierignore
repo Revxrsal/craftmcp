@@ -1,0 +1,32 @@
+# Dependency folders
+node_modules/
+dist/
+build/
+out/
+.target/
+
+# Tauri output
+src-tauri/target/
+src-tauri/.cargo/
+src-tauri/Cargo.lock
+
+# Lock and package files (don’t format them)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Media or generated assets
+*.mp4
+*.png
+*.jpg
+*.gif
+*.svg
+*.webm
+
+# Coverage / reports
+coverage/
+reports/
+
+# Environment files
+.env
+.env.*

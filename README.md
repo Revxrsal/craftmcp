@@ -6,6 +6,8 @@ as tools for any AI assistant via the [Model Context Protocol (MCP)](https://mod
 Write a TypeScript file. CraftMCP parses it, generates a JSON schema, and serves it as a live MCP server — no
 boilerplate, no configuration, no framework.
 
+![Screenshot](https://images2.imgbox.com/8e/27/XNHTcMti_o.png)
+
 ---
 
 ## What it looks like
